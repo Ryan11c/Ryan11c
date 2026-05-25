@@ -2,7 +2,7 @@
 
 ### Computer Science student at the University of California, Irvine 
 
-* Languages: Python, JavaScript, TypeScript, C++
+* Languages: C, C++, Assembly, Python, JavaScript, TypeScript
 * Frontend: React (with TypeScript), HTML, CSS
 * Backend: Django, Flask, Node.js
 
