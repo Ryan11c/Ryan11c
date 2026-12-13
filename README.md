@@ -1,10 +1,8 @@
-## Hi there 👋
+## Helloo
 
 ### Computer Science student at the University of California, Irvine 
 
-* Languages: C, C++, Assembly, Python, JavaScript, TypeScript
-* Frontend: React (with TypeScript), HTML, CSS
-* Backend: Django, Flask, Node.js
+* Languages: C, C++, Assembly, Python
 
 <!--
 **Ryan11c/Ryan11c** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
